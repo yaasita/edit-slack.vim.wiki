@@ -38,6 +38,9 @@
     set fileencodings+=utf-8
     set encoding=utf-8
 
+syntax を有効にすることでスレッドのURIを隠す事が出来ます
+
+![syntax-on](https://i.imgur.com/HKyCjaV.gif)
 
 ## 設定
 
