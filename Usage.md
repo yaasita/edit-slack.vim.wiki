@@ -11,19 +11,23 @@ slack://ch/_**channel name**_
 slack://ch/_**channel name**_/_**timestamp**_
 
 
-カーソル下にslack uriがあった場合は`gf`コマンドで開けます
-
 例
 
     vim slack://ch/general
-    vim slack://ch/user1
+    vim slack://ch/general/1613760946.001500
 
 ## channel list
 
+チャンネル一覧を開きます
+
+![list](https://i.imgur.com/dSnBRrQ.gif)
+
+
+カーソル下にslack uriがあった場合は`gf`コマンドで開けます
 
 ## open channel
 
-
+![open](https://i.imgur.com/wIkX54B.gif)
 :EditSlackOpenReplies
 
  :EditSlackJoin
@@ -36,14 +40,18 @@ slack://ch/_**channel name**_/_**timestamp**_
 
 ## send message
 
+![send](https://i.imgur.com/1IL5e9q.gif)
+
 :w
 
+how are you?
 postを行います
 
 スレッドの場合は...
 
 ## file upload/download
 
+![download](https://i.imgur.com/KnWov93.gif)
 
  :EditSlackUploadFile
 
@@ -51,6 +59,8 @@ postを行います
  :EditSlackDownloadFile
 
 ## search
+
+![search](https://i.imgur.com/jfIvJ45.gif)
 
 :EditSlackSearch
 
