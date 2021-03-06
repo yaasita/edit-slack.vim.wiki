@@ -20,7 +20,7 @@
 
     Plugin 'yaasita/edit-slack.vim'
 
-[Vim packages](http://vimhelp.appspot.com/repeat.txt.html#packages) (since Vim 7.4.1528)
+[Vim packages](http://vimhelp.appspot.com/repeat.txt.html#packages)の場合は以下のコマンドでインストールします
 
     git clone https://github.com/yaasita/edit-slack.vim ~/.vim/pack/plugins/start/edit-slack.vim
 
