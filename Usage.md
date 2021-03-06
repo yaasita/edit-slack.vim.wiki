@@ -4,15 +4,13 @@
 
 通常チャンネルは
 
-
-    slack://ch/_チャンネル名_
-    slack://ch/_ユーザー名_
+slack://ch/_**channel name**_  
 
 スレッドの場合
 
-slack://ch/_チャンネル名_/_タイムスタンプ_
+slack://ch/_**channel name**_/_**timestamp**_
 
-となっています
+
 カーソル下にslack uriがあった場合は`gf`コマンドで開けます
 
 例
