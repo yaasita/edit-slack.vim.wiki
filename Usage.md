@@ -4,11 +4,13 @@
 
 通常チャンネルは
 
-    slack://ch/チャンネル名 or ユーザー名
 
-でスレッドの場合
+slack://ch/_チャンネル名_
+slack://ch/_ユーザー名_
 
-    slack://ch/チャンネル名/タイムスタンプ
+スレッドの場合
+
+slack://ch/_チャンネル名_/_タイムスタンプ_
 
 となっています
 カーソル下にslack uriがあった場合は`gf`コマンドで開けます
@@ -17,6 +19,8 @@
 
     vim slack://ch/general
     vim slack://ch/user1
+
+## channel list
 
 ## open channel
 
@@ -36,6 +40,8 @@
 :w
 
 postを行います
+
+スレッドの場合は...
 
 ## file upload/download
 
