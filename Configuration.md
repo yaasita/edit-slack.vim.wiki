@@ -54,6 +54,6 @@ vimrcに設定できる項目
     - 例) `g:edit_slack_cache = "/tmp/cache.json"`
 - g:edit_slack_search_word(optional)
     - vim slack://search で開いたときの検索ワードを指定します
-    - 指定しなくても、:EditSlackSearch コマンドで上書きされます
+    - 指定しなくても、[:EditSlackSearch](Usage#search) コマンドで上書きされます
     - `let g:edit_slack_search_word = "on:today"`
 
