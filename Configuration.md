@@ -47,10 +47,13 @@ vimrcに設定できる項目
     - oauth tokenを設定します
 - g:edit_slack_debug(optional)
     - デバッグモードにしてコマンドを表示します
+    - 例) `g:edit_slack_debug = 1`
 - g:edit_slack_cache(optional)
     - キャッシュファイルを指定します
     - 指定しない場合はvim起動時に一時ファイルを作成します
+    - 例) `g:edit_slack_cache = "/tmp/cache.json"`
 - g:edit_slack_search_word(optional)
     - vim slack://search で開いたときの検索ワードを指定します
     - 指定しなくても、:EditSlackSearch コマンドで上書きされます
+    - `let g:edit_slack_search_word = "on:today"`
 

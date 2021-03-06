@@ -45,7 +45,7 @@ postを行います
 
  :EditSlackDownloadFile
 
-## 検索
+## search
 
 :EditSlackSearch
 
