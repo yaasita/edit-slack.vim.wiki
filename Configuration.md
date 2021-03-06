@@ -55,5 +55,4 @@ vimrcに設定できる項目
 - g:edit_slack_search_word(optional)
     - vim slack://search で開いたときの検索ワードを指定します
     - 指定しなくても、[:EditSlackSearch](Usage#search) コマンドで上書きされます
-    - `let g:edit_slack_search_word = "on:today"`
-
+    - 例) `let g:edit_slack_search_word = "on:today"`
