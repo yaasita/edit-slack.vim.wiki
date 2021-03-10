@@ -1,5 +1,7 @@
 # Usage
 
+<!-- gif size is from chrome window 600x300 -->
+
 ## slack uri
 
 通常チャンネルは
@@ -9,7 +11,6 @@ slack://ch/_**channel name**_
 スレッドの場合
 
 slack://ch/_**channel name**_/_**timestamp**_
-
 
 例
 
@@ -44,7 +45,6 @@ slack://ch/_**channel name**_/_**timestamp**_
 
 :w
 
-how are you?
 postを行います
 
 スレッドの場合は...
@@ -53,10 +53,11 @@ postを行います
 
 ![download](https://i.imgur.com/KnWov93.gif)
 
- :EditSlackUploadFile
+    :EditSlackDownloadFile
 
+![upload](https://i.imgur.com/NK3S7Hw.gif)
 
- :EditSlackDownloadFile
+    :EditSlackUploadFile
 
 ## search
 
