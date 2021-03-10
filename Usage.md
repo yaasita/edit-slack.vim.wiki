@@ -1,7 +1,5 @@
 # Usage
 
-<!-- gif size is from chrome window 600x300 -->
-
 ## slack uri
 
 通常チャンネルは
@@ -20,6 +18,7 @@
 
     # in vim
     :e slack://ch/general
+    :e slack://ch/general/1613760946.001500
 
 ## channel list
 
@@ -44,8 +43,11 @@
 
 ## start a thread
 
+![openreplies](https://i.imgur.com/5eA8Nnp.gif)
 
     :EditSlackOpenReplies
+
+スレッドを開きます
 
 ## send message
 
@@ -53,33 +55,36 @@
 
     :w
 
-postを行います
+slackへpostします
 
 ## send message to thread
 
-スレッドの場合は...
+![postthread](https://i.imgur.com/NA1rl91.gif)
 
-## file upload/download
+スレッドにメッセージを送信します
+`[x] Also send to channel` を入れると[channelにも投稿](https://64.media.tumblr.com/ecdb2b5ff694786b9d2f61aefa53bc75/8e3179c19ddfd8cf-a5/s400x600/fac730503ffb838b2fdb33fb8d3915060da09b67.png)します
+現在slackにバグがあり、broadcastした場合は名前がアプリ名になってしまいます
+
+## file download
 
 ![download](https://i.imgur.com/KnWov93.gif)
 
-    :EditSlackDownloadFile
+    :EditSlackDownloadFile /path/to/savefile
+
+slackのファイルをダウンロードします
+
+## file upload
 
 ![upload](https://i.imgur.com/NK3S7Hw.gif)
 
-    :EditSlackUploadFile
+    :EditSlackUploadFile /path/to/uploadfile
+
+ローカルファイルをslackへアップロードします
 
 ## search
 
 ![search](https://i.imgur.com/jfIvJ45.gif)
 
-:EditSlackSearch
+    :EditSlackSearch search_word
 
-    # open channels list
-    vim slack://ch
-    # gf command opens a chat under the cursor
-
-    # post
-    # write it under the "=== Message ===" mark
-    :w
-
+slackを検索します
