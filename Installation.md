@@ -2,11 +2,9 @@
 
 ## download vim script
 
-好きなパッケージマネージャーを使い
-[runtimepath](https://vimhelp.org/options.txt.html#%27runtimepath%27)上にvimscriptを置きます
+Use your favorite package manager to place vimscript on [runtimepath](https://vimhelp.org/options.txt.html#%27runtimepath%27).
 
-お使いのパッケージマネージャーに合わせて
-以下のようにvimrcに追加します
+Add the following to vimrc by the package manager.
 
 [vim-plug](https://github.com/junegunn/vim-plug)
 
@@ -20,7 +18,7 @@
 
     Plugin 'yaasita/edit-slack.vim'
 
-[Vim packages](http://vimhelp.appspot.com/repeat.txt.html#packages)の場合は以下のコマンドでインストールします
+For [Vim packages](http://vimhelp.appspot.com/repeat.txt.html#packages), use the following command to install
 
     git clone https://github.com/yaasita/edit-slack.vim ~/.vim/pack/plugins/start/edit-slack.vim
 
@@ -32,20 +30,20 @@
 * [Windows 64bit](https://github.com/yaasita/edit-slack/releases/download/v1.0.0/windows-amd64-edit-slack.exe)
 * [macOS intel64bit](https://github.com/yaasita/edit-slack/releases/download/v1.0.0/darwin-amd64-edit-slack)
 
-バイナリファイルを edit-slack.vim ディレクトリに保存します
-名前は edit-slackにして実行権限を付けます
-(windowsユーザーは edit-slack.exeにしてください)
+Save the binary file in the edit-slack.vim directory.
+Name it edit-slack and give it execute permissions (windows users should use edit-slack.exe).
 
-Linuxユーザー例
+Linux user example
 
     cd /path/to/install/directory/edit-slack.vim
     curl -L -O https://github.com/yaasita/edit-slack/releases/download/v1.0.0/linux-amd64-edit-slack
     mv linux-amd64-edit-slack edit-slack
     chmod +x edit-slack
 
-その他、ユーザーは手動で go buildして下さい
+Otherwise, users should go build manually.
 
-例
+example
+
     git clone https://github.com/yaasita/edit-slack.git
     cd edit-slack.git
 
