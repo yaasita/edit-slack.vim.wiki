@@ -2,9 +2,9 @@
 
 ## get OAuth token
 
-[slack app page](https://api.slack.com/apps) からトークンを取得します
+Get the token from the [slack app page](https://api.slack.com/apps)
 
-以下のスコープが必要です
+You need the following scopes.
 
 * identify
 * channels:history
@@ -23,13 +23,11 @@
 * files:write
 * groups:write
 
-
-[youtube解説](https://www.youtube.com/watch?v=z9PD7-UXSbA)
+[youtube video](https://www.youtube.com/watch?v=z9PD7-UXSbA)
 
 ## add vimrc
 
-
-以下の設定を~/.vimrcに追加します
+Add the following configuration to ~/.vimrc
 
     syntax on
     let g:edit_slack_token = "xoxp-xxxxxxxxxx-xxxxxxxxxx-xxxxxxxxxx-xxxxxx"
@@ -38,25 +36,25 @@
     set fileencodings+=utf-8
     set encoding=utf-8
 
-syntax を有効にすることでスレッドのURIを隠す事が出来ます
+You can hide the URI of a thread by enabling syntax
 
 ![syntax-on](https://i.imgur.com/HKyCjaV.gif)
 
-## 設定
+## Options
 
-vimrcに設定できる項目
+Items that can be set in vimrc
 
 - g:edit_slack_token(required)
-    - oauth tokenを設定します
-    - 例) `et g:edit_slack_token = $MY_SLACK_TOKEN`
+    - Set the oauth token
+    - e.g.) `et g:edit_slack_token = $MY_SLACK_TOKEN`
 - g:edit_slack_debug(optional)
-    - デバッグモードにしてコマンドを表示します
-    - 例) `let g:edit_slack_debug = 1`
+    - Go into debug mode and display the command
+    - e.g.) `let g:edit_slack_debug = 1`
 - g:edit_slack_cache(optional)
-    - キャッシュファイルを指定します
-    - 指定しない場合はvim起動時に一時ファイルを作成します
-    - 例) `let g:edit_slack_cache = "/tmp/cache.json"`
+    - Specify the cache file
+    - If not specified, a temporary file will be created when vim starts.
+    - e.g.) `let g:edit_slack_cache = "/tmp/cache.json"`
 - g:edit_slack_search_word(optional)
-    - vim slack://search で開いたときの検索ワードを指定します
-    - 指定しなくても、[:EditSlackSearch](Usage#search) コマンドで上書きされます
-    - 例) `let g:edit_slack_search_word = "on:today"`
+    - Specifies the search word when opened with `vim slack://search`.
+    - If you don't specify it, it will be overridden by the [:EditSlackSearch](Usage#search) command
+    - e.g.) `let g:edit_slack_search_word = "on:today"`
