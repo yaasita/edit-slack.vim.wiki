@@ -2,15 +2,15 @@
 
 ## slack uri
 
-通常チャンネルは
+A normal channel has the following structure.
 
     slack://ch/<channel name>
 
-スレッドの場合
+For threads
 
     slack://ch/<channel name>/<timestamp>
 
-例
+example
 
     # in shell
     vim slack://ch/general
@@ -26,8 +26,8 @@
 
     :e slack://ch
 
-チャンネル一覧を開きます
-カーソル下にslack uriがあった場合は`gf`コマンドで開けます
+Open the channel list.
+If there is a slack uri under the cursor, open it with the `gf` command.
 
 ## open channel
 
@@ -35,11 +35,11 @@
 
     :EditSlackJoin
 
-チャンネルに参加します
+Join the current channel.
 
     :EditSlackLeave
 
-チャンネルから退出します
+Leave the current channel.
 
 ## start a thread
 
@@ -47,7 +47,7 @@
 
     :EditSlackOpenReplies
 
-スレッドを開きます
+Open the thread.
 
 ## send message
 
@@ -55,15 +55,17 @@
 
     :w
 
-slackへpostします
+Post to slack.
 
 ## send message to thread
 
 ![postthread](https://i.imgur.com/NA1rl91.gif)
 
-スレッドにメッセージを送信します
-`[x] Also send to channel` を入れると[channelにも投稿](https://64.media.tumblr.com/ecdb2b5ff694786b9d2f61aefa53bc75/8e3179c19ddfd8cf-a5/s400x600/fac730503ffb838b2fdb33fb8d3915060da09b67.png)します
-現在slackにバグがあり、broadcastした場合は名前がアプリ名になってしまいます
+Send a message to the thread.
+
+If you include `[x] Also send to channel`, it will also [post to the channel](https://64.media.tumblr.com/ecdb2b5ff694786b9d2f61aefa53bc75/8e3179c19ddfd8cf-a5/s400x600/fac730503ffb838b2fdb33fb8d3915060da09b67.png).
+
+Currently there is a bug in slack, when you send a broadcast, your name becomes the name of the app.
 
 ## file download
 
@@ -71,7 +73,7 @@ slackへpostします
 
     :EditSlackDownloadFile /path/to/savefile
 
-slackのファイルをダウンロードします
+Download the slack file.
 
 ## file upload
 
@@ -79,7 +81,7 @@ slackのファイルをダウンロードします
 
     :EditSlackUploadFile /path/to/uploadfile
 
-ローカルファイルをslackへアップロードします
+Upload local files to slack.
 
 ## search
 
@@ -87,4 +89,4 @@ slackのファイルをダウンロードします
 
     :EditSlackSearch search_word
 
-slackを検索します
+Search for keywords in slack.
