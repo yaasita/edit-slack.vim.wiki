@@ -6,4 +6,4 @@ The executable is made in go.
 (c) [gopher stickers](https://github.com/tenntenn/gopher-stickers)
 
 ---
-Next: [Installation](Installation)
+- Next: [Installation](Installation)

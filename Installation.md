@@ -53,5 +53,5 @@ example
 	GOOS=freebsd GOARCH=amd64 CGO_ENABLED=0 go build
 
 ---
-Previous: [Overview](Overview)
-Next: [Configuration](Configuration)
+- Previous: [Overview](Overview)
+- Next: [Configuration](Configuration)
