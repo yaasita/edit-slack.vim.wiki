@@ -1,4 +1,3 @@
-# Overview
 
 This plugin requires a vimscript and an [executable binary](https://github.com/yaasita/edit-slack) for communication.
 The executable is made in go.
