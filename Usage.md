@@ -90,3 +90,6 @@ Upload local files to slack.
     :EditSlackSearch search_word
 
 Search for keywords in slack.
+
+---
+- Previous: [Configuration](Configuration)

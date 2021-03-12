@@ -56,3 +56,7 @@ Items that can be set in vimrc
     - Specifies the search word when opened with `vim slack://search`.
     - If you don't specify it, it will be overridden by the [:EditSlackSearch](Usage#search) command
     - e.g.) `let g:edit_slack_search_word = "on:today"`
+
+---
+- Previous: [Configuration](Configuration)
+- Next: [Usage](Usage)
