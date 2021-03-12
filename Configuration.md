@@ -58,5 +58,5 @@ Items that can be set in vimrc
     - e.g.) `let g:edit_slack_search_word = "on:today"`
 
 ---
-- Previous: [Configuration](Configuration)
+- Previous: [Installation](Installation)
 - Next: [Usage](Usage)
