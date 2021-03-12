@@ -1,5 +1,5 @@
 
-## download vim script
+# download vim script
 
 Use your favorite package manager to place vimscript on [runtimepath](https://vimhelp.org/options.txt.html#%27runtimepath%27).
 
@@ -22,7 +22,7 @@ For [Vim packages](http://vimhelp.appspot.com/repeat.txt.html#packages), use the
     git clone https://github.com/yaasita/edit-slack.vim ~/.vim/pack/plugins/start/edit-slack.vim
 
 
-## download [edit-slack](https://github.com/yaasita/edit-slack) binary
+# download [edit-slack](https://github.com/yaasita/edit-slack) binary
 
 
 * [Linux 64bit](https://github.com/yaasita/edit-slack/releases/download/v1.0.0/linux-amd64-edit-slack)
@@ -51,3 +51,7 @@ example
 
     # freebsd amd64
 	GOOS=freebsd GOARCH=amd64 CGO_ENABLED=0 go build
+
+---
+Previous: [Overview](Overview)
+Next: [Configuration](Configuration)

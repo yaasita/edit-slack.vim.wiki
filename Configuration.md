@@ -1,6 +1,4 @@
-# Configuration
-
-## get OAuth token
+# get OAuth token
 
 Get the token from the [slack app page](https://api.slack.com/apps)
 
@@ -25,7 +23,7 @@ You need the following scopes.
 
 [youtube video](https://www.youtube.com/watch?v=z9PD7-UXSbA)
 
-## add vimrc
+# add vimrc
 
 Add the following configuration to ~/.vimrc
 
@@ -40,7 +38,7 @@ You can hide the URI of a thread by enabling syntax
 
 ![syntax-on](https://i.imgur.com/HKyCjaV.gif)
 
-## Options
+# Options
 
 Items that can be set in vimrc
 
