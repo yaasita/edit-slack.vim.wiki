@@ -1,4 +1,3 @@
-# Installation
 
 ## download vim script
 
